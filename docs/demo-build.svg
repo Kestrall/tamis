@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1356" height="794" viewBox="0 0 1356 794" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13">
+<rect width="1356" height="794" rx="14" fill="#0d1117"/>
+<text x="20" y="44" fill="#f0f6fc" font-size="20" font-weight="700">Lignes répétées, barres de progression, lignes géantes</text>
+<rect x="1156" y="22" width="180" height="32" rx="16" fill="#0f2e1a" stroke="#3fb950"/>
+<text x="1246" y="43" fill="#3fb950" font-size="15" font-weight="700" text-anchor="middle">−72 % de tokens</text>
+<rect x="20" y="76" width="648" height="698" rx="10" fill="#161b22" stroke="#30363d"/>
+<circle cx="40" cy="96" r="6" fill="#ff5f57"/><circle cx="60" cy="96" r="6" fill="#febc2e"/><circle cx="80" cy="96" r="6" fill="#28c840"/>
+<text x="104" y="101" fill="#6e7681" font-weight="700" font-size="14">sans tamis</text>
+<text x="652" y="101" fill="#6e7681" font-size="12" text-anchor="end">2 399 car. ≈ 599 tokens</text>
+<line x1="20" y1="116" x2="668" y2="116" stroke="#30363d"/>
+<text x="36" y="140" fill="#d2a8ff" xml:space="preserve">$ npm run build</text>
+<text x="36" y="158" fill="#c9d1d9" xml:space="preserve">&gt; app@2.4.0 build</text>
+<text x="36" y="176" fill="#c9d1d9" xml:space="preserve">&gt; vite build</text>
+<text x="36" y="194" fill="#c9d1d9" xml:space="preserve">vite v6.0.3 building for production...</text>
+<text x="36" y="212" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="230" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="248" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="266" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="284" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="302" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="320" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="338" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="356" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="374" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="392" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="410" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="428" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="446" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="464" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="482" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="500" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="518" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="536" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="554" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="572" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="590" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="608" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="626" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="644" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="662" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="680" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="698" fill="#c9d1d9" xml:space="preserve">␛[32m✓␛[0m transforming src/components/Widget.tsx</text>
+<text x="36" y="716" fill="#c9d1d9" xml:space="preserve">␍ 12% [=====               ] modules␍ 48% [==========          ] modules␍100% </text>
+<text x="36" y="734" fill="#6e7681" font-style="italic">… 17 lignes de plus (coupé pour l’image)</text>
+<rect x="688" y="76" width="648" height="374" rx="10" fill="#161b22" stroke="#30363d"/>
+<circle cx="708" cy="96" r="6" fill="#ff5f57"/><circle cx="728" cy="96" r="6" fill="#febc2e"/><circle cx="748" cy="96" r="6" fill="#28c840"/>
+<text x="772" y="101" fill="#39c5cf" font-weight="700" font-size="14">avec tamis</text>
+<text x="1320" y="101" fill="#6e7681" font-size="12" text-anchor="end">665 car. ≈ 166 tokens</text>
+<line x1="688" y1="116" x2="1336" y2="116" stroke="#30363d"/>
+<text x="704" y="140" fill="#d2a8ff" xml:space="preserve">$ npm run build</text>
+<text x="704" y="158" fill="#c9d1d9" xml:space="preserve">&gt; app@2.4.0 build</text>
+<text x="704" y="176" fill="#c9d1d9" xml:space="preserve">&gt; vite build</text>
+<text x="704" y="194" fill="#c9d1d9" xml:space="preserve">vite v6.0.3 building for production...</text>
+<text x="704" y="212" fill="#3fb950" xml:space="preserve">✓ transforming src/components/Widget.tsx</text>
+<text x="704" y="230" fill="#39c5cf" xml:space="preserve">  [tamis : ligne précédente répétée 27 fois de plus]</text>
+<text x="704" y="248" fill="#c9d1d9" xml:space="preserve">100% [====================] modules</text>
+<text x="704" y="266" fill="#e3b341" xml:space="preserve">(!) warning: chunk vendor-react.js is larger than 500 kB after minification. C</text>
+<text x="704" y="284" fill="#c9d1d9" xml:space="preserve">  onsider: - Using dynamic import() to code-split the application - Use build.</text>
+<text x="704" y="302" fill="#c9d1d9" xml:space="preserve">  rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/</text>
+<text x="704" y="320" fill="#c9d1d9" xml:space="preserve">  configuration-options/#output- …[+365 car.]</text>
+<text x="704" y="338" fill="#c9d1d9" xml:space="preserve"></text>
+<text x="704" y="356" fill="#c9d1d9" xml:space="preserve">dist/index.html                 0.46 kB │ gzip:   0.30 kB</text>
+<text x="704" y="374" fill="#c9d1d9" xml:space="preserve">dist/assets/index-4f2a.css     18.12 kB │ gzip:   4.07 kB</text>
+<text x="704" y="392" fill="#c9d1d9" xml:space="preserve">dist/assets/index-9c1b.js     512.80 kB │ gzip: 165.02 kB</text>
+<text x="704" y="410" fill="#3fb950" xml:space="preserve">✓ built in 4.21s</text>
+</svg>

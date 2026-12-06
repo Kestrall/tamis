@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14">
+<rect width="900" height="96" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="36" fill="#6e7681">&gt; <tspan fill="#c9d1d9">corrige le test qui échoue</tspan></text>
+<line x1="20" y1="52" x2="880" y2="52" stroke="#30363d"/>
+<text x="20" y="78" fill="#39c5cf" font-weight="700">🧹 tamis <tspan fill="#c9d1d9" font-weight="400">session −12.4k tok (48 %, 23 sorties) · jour −42.9k</tspan></text>
+</svg>
